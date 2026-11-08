@@ -1,0 +1,16 @@
+name: Feature request
+description: Something the platform should do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: The problem, from a user's point of view.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: A proposal
+      description: How it could work, which service it belongs to, any data source it needs (and its terms).

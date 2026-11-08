@@ -1,57 +1,31 @@
-# portfoliAI 🚀
+# PortfoliAI
 
-### Turning Raw Transaction Data into AI-Powered Financial Intelligence.
+A personal-finance and investment platform you run yourself: portfolios and their performance,
+bank and on-chain wallets, real estate, taxes (Italy's first), reports and an AI assistant over
+your own data. Everything runs on your machine, with no third-party account required: the
+authentication, the database, the object storage and the email all run in the development stack.
 
-**portfoliAI** is an automated financial reporting platform designed to help investors, asset managers, and fintech platforms gain institutional-grade clarity over their portfolios. By processing raw transaction files, our platform instantly generates highly precise, compliant, and visually stunning interactive dashboards and PDF reports.
+## How it is built
 
-[🌐 Visit portfoliAI](#) • [📬 Contact Support](#) • [🛡️ Security & Privacy](#)
+Small Python services speaking gRPC behind one public API, and two frontends:
 
----
+- **[forum](https://github.com/portfoliai-labs/forum)**: the stack (`docker compose`), the service
+  template, the shared libraries and the documentation; start here.
+- **ianus**: the public API; **civis** users; **tessera** plans; **nucleo** portfolios;
+  **mercurius** market data; **census** instruments' profiles; **arca** wallets and banks;
+  **catena** and **mercatura** on-chain; **praedium** real estate; **scriba** reports; **acta**
+  the journal; **nuntius** news; **praeco** notifications; **colloquium** advisors' chat;
+  **augur**, **interpres** and **custos** the AI assistant.
+- **atrium**, the web app (Next.js), and **tabella**, the mobile app (Flutter).
 
-## 💡 What is portfoliAI?
+## Data
 
-Managing multi-asset portfolios across different brokers often leads to fragmented data, hidden fees, and skewed performance metrics. portfoliAI solves this by providing a developer-friendly, secure, and production-ready infrastructure that abstracts the complexity of quantitative finance reporting.
+Market data comes from public sources (central banks, ESMA's FIRDS, the SEC, GLEIF, OpenFIGI)
+and from sources you enable under your own terms (Yahoo Finance, EODHD and others allow
+personal use, or need your own key). What each one allows is in forum's
+[docs/data-sources.md](https://github.com/portfoliai-labs/forum/blob/main/docs/data-sources.md).
 
-Our core engine ingests financial data, runs comprehensive data validation, and leverages fine-tuned Language Models to write sophisticated market narratives and portfolio health checks.
+## License
 
-### Key Features
-*   📊 **ROI Analysis Over Time:** Tracks consolidated historical returns, fully incorporating past sales, liquidations, and realized profits for an accurate lifetime equity curve.
-*   🔍 **Granular Cost Breakdown:** Uncovers explicit platform commissions and statistically models implicit bid-ask spread costs based on high-precision intraday tracking.
-*   🌡️ **Risk & Volatility Diagnostics:** Computes rolling volatility (e.g., 21-day windows), downside exposure, and benchmark tracking errors.
-*   🌐 **Native Multi-Language Support:** Fully localized architecture (supporting English, Italian, and more) across all generated reports, email notifications, and UI components.
-
----
-
-## 🛠️ The Tech Stack
-
-We believe in building fast, deterministic, and highly scannable architectures. This organization houses the core sub-systems of the portfoliAI ecosystem:
-
-*   **Backend Engineering:** Robust data processing and AI orchestration built with **Python**, **LangChain**, and **Pydantic** for strict schema enforcement and deterministic JSON outputs.
-*   **AI Infrastructure:** Multi-provider architecture supporting high-throughput cloud models (e.g., Google Gemini Flash) and enterprise self-hosted setups via **Ollama** (Llama 3.3).
-*   **Frontend & UI:** High-performance, reactive edge dashboards deployed on **Vercel** using **TypeScript**.
-*   **Localization:** Industrial-grade internationalization workflow managed via **Babel (Gettext)**, ensuring compiled, bulletproof `.mo` catalogs for backend and email templates.
-
----
-
-## 🔒 Security & Data Privacy First
-
-Financial data requires absolute discretion. We bake privacy directly into our development lifecycle:
-*   **Isolated Environments:** Clear boundary separation between user datasets, LLM prompts, and static codebases.
-*   **Strict Anonymization:** Data payloads are programmatically stripped of personally identifiable information (PII) before interacting with any analytical engine.
-*   **Deterministic Workflows:** We force open-source models to run on strict grammatical constraints (`temperature: 0.0`), neutralizing data hallucination risks entirely.
-
----
-
-## 🤝 Let's Connect
-
-We are currently in active development, moving fast towards our public beta launch. 
-
-*   **Are you a developer?** Check out our public repositories or guidelines if you are interested in our Web3 integrations or data parsing microservices.
-*   **Are you an institution or partner?** If you want to integrate portfoliAI's automated PDF reporting engine into your existing fintech platform via our upcoming API, reach out to us.
-
----
-
-<p align="center">
-  Generated with precision. Driven by intelligence. <br>
-  <strong>© 2026 portfoliAI. All rights reserved.</strong>
-</p>
+Apache License 2.0. Contributions are welcome: see [CONTRIBUTING.md](https://github.com/portfoliai-labs/.github/blob/main/CONTRIBUTING.md)
+and the [security policy](https://github.com/portfoliai-labs/.github/blob/main/SECURITY.md).
