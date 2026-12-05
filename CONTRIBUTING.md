@@ -1,18 +1,18 @@
-# Contributing to PortfoliAI
+# Contributing to Videres
 
-Thank you for helping. PortfoliAI is a set of services and two frontends that anyone runs on
-their own machine; [forum](https://github.com/portfoliai-labs/forum) holds what they share: the
+Thank you for helping. Videres is a set of services and two frontends that anyone runs on
+their own machine; [forum](https://github.com/videres-labs/forum) holds what they share: the
 development stack, the service template, the shared libraries and the documentation.
 
 ## Before you start
 
-- Read forum's [docs/conventions.md](https://github.com/portfoliai-labs/forum/blob/main/docs/conventions.md)
+- Read forum's [docs/conventions.md](https://github.com/videres-labs/forum/blob/main/docs/conventions.md)
   (contracts, errors, events, data, types) and
-  [docs/service-map.md](https://github.com/portfoliai-labs/forum/blob/main/docs/service-map.md)
+  [docs/service-map.md](https://github.com/videres-labs/forum/blob/main/docs/service-map.md)
   (what each service owns). Each repository's `CLAUDE.md` describes its own layout.
 - For anything larger than a fix, open an issue first, so the design can be agreed before the work.
 - A new data source must be one whose terms allow what the platform does with it: see
-  [docs/data-sources.md](https://github.com/portfoliai-labs/forum/blob/main/docs/data-sources.md).
+  [docs/data-sources.md](https://github.com/videres-labs/forum/blob/main/docs/data-sources.md).
   Sources that forbid automated access aren't accepted, and nothing may work around a site's
   protection.
 

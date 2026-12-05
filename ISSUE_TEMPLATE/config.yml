@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Report a security vulnerability
-    url: https://github.com/portfoliai-labs/forum/security/advisories/new
+    url: https://github.com/videres-labs/videres/security/advisories/new
     about: Privately, never in a public issue (see SECURITY.md).

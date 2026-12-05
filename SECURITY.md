@@ -1,6 +1,6 @@
 # Security policy
 
-PortfoliAI is software you run yourself, for yourself: there is no hosted service. A
+Videres is software you run yourself, for yourself: there is no hosted service. A
 vulnerability is in the code, and every self-hosted instance may have it.
 
 ## Reporting a vulnerability
@@ -11,7 +11,7 @@ request or discussion.
 
 Include what you can: the repository and version (or commit), what an attacker can do, the
 steps to reproduce it, and any proof of concept. If you don't know which repository it belongs
-to, report it on [forum](https://github.com/portfoliai-labs/forum).
+to, report it on [videres](https://github.com/videres-labs/videres).
 
 ## What to expect
 

@@ -1,7 +1,7 @@
 # Videres trademarks
 
 "Videres" (the word) and the Videres logos and icons (together, the "Trademarks") identify the
-official Videres project, maintained by Matteo Piacentini. The project's earlier name, PortfoliAI,
+official Videres project, maintained by Matteo Piacentini. The project's earlier name, Videres,
 still found in parts of the code, is covered the same way.
 
 The code is published under the GNU Affero General Public License v3.0 only (AGPL-3.0-only). That
@@ -39,6 +39,6 @@ The license lets you fork the code and distribute your changes. When you do:
 ## Asking for permission
 
 For any use not covered here, open an issue in the
-[forum repository](https://github.com/portfoliai-labs/forum/issues) before using the Trademarks.
+[videres repository](https://github.com/videres-labs/videres/issues) before using the Trademarks.
 
 This policy may change; the version in this repository is the one that applies.
