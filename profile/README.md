@@ -63,7 +63,7 @@ also a web app and a mobile app.
 
 | Area | Repositories |
 |---|---|
-| Apps | **atrium** web app (Next.js) · **tabella** mobile app (Flutter) · **vestibulum** website |
+| Apps | **atrium** web app (Next.js) · **tabella** mobile app (Flutter) |
 | Gateway and accounts | **ianus** public API · **civis** users · **tessera** plans |
 | Investments | **nucleo** portfolios · **mercurius** market data · **census** instruments' profiles · **mercatura** orders · **negotiator** brokers |
 | Money | **arca** wallets and banks · **catena** on chain · **fiscus** taxes · **praedium** real estate |
