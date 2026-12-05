@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <title>Videres</title>
+  <path d="M66 58 L32 91 Q24 100 32 109 L66 142 M134 58 L168 91 Q176 100 168 109 L134 142" fill="none" stroke="#1F1A16" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="rotate(-90 100 100)" fill="none" stroke-width="16">
+    <circle cx="100" cy="100" r="23" stroke="#B4532A" stroke-dasharray="62 144.5"/>
+    <circle cx="100" cy="100" r="23" stroke="#E0A47A" stroke-dasharray="40 144.5" stroke-dashoffset="-66"/>
+    <circle cx="100" cy="100" r="23" stroke="#6E8B88" stroke-dasharray="30.5 144.5" stroke-dashoffset="-110"/>
+  </g>
+</svg>
