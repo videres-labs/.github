@@ -1,7 +1,7 @@
-# Lituus trademarks
+# Tanaquil trademarks
 
-"Lituus" (the word) and the Lituus logos and icons (together, the "Trademarks") identify the
-official Lituus project, maintained by Matteo Piacentini. The project's earlier name, PortfoliAI,
+"Tanaquil" (the word) and the Tanaquil logos and icons (together, the "Trademarks") identify the
+official Tanaquil project, maintained by Matteo Piacentini. The project's earlier name, PortfoliAI,
 still found in parts of the code, is covered the same way.
 
 The code is published under the GNU Affero General Public License v3.0 only (AGPL-3.0-only). That
@@ -10,12 +10,12 @@ what you may do with them.
 
 ## Allowed without asking
 
-1. Refer to Lituus accurately and descriptively: "compatible with Lituus", "runs Lituus", "based
-   on Lituus", as long as nothing suggests that the project endorses you.
+1. Refer to Tanaquil accurately and descriptively: "compatible with Tanaquil", "runs Tanaquil", "based
+   on Tanaquil", as long as nothing suggests that the project endorses you.
 2. Use the Trademarks in articles, reviews, tutorials, talks, screenshots and documentation about
-   Lituus.
-3. Run the official, unmodified releases, for yourself or for others, and call them Lituus.
-4. Redistribute the official, unmodified releases and call them Lituus.
+   Tanaquil.
+3. Run the official, unmodified releases, for yourself or for others, and call them Tanaquil.
+4. Redistribute the official, unmodified releases and call them Tanaquil.
 5. Use the Trademarks to link to the official project.
 
 ## Not allowed without written permission
@@ -32,9 +32,9 @@ what you may do with them.
 
 The license lets you fork the code and distribute your changes. When you do:
 
-- give your version a name that isn't Lituus or confusingly similar to it;
-- remove the Lituus logos, icons and other brand assets, including from app stores and websites;
-- you may say, accurately, that your version is "based on Lituus" or "a fork of Lituus".
+- give your version a name that isn't Tanaquil or confusingly similar to it;
+- remove the Tanaquil logos, icons and other brand assets, including from app stores and websites;
+- you may say, accurately, that your version is "based on Tanaquil" or "a fork of Tanaquil".
 
 ## Asking for permission
 

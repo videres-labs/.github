@@ -30,5 +30,5 @@ personal use, or need your own key). What each one allows is in forum's
 GNU Affero General Public License v3.0 only (AGPL-3.0-only). Contributions are welcome under the
 [CLA](https://github.com/portfoliai-labs/.github/blob/main/CLA.md): see [CONTRIBUTING.md](https://github.com/portfoliai-labs/.github/blob/main/CONTRIBUTING.md)
 and the [security policy](https://github.com/portfoliai-labs/.github/blob/main/SECURITY.md).
-The name Lituus and its logos are trademarks, not covered by the license: see
+The name Tanaquil and its logos are trademarks, not covered by the license: see
 [TRADEMARKS.md](https://github.com/portfoliai-labs/.github/blob/main/TRADEMARKS.md).
