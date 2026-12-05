@@ -26,15 +26,15 @@ development stack, the service template, the shared libraries and the documentat
    (forum's conventions, "Layers").
 5. No secrets in commits: they go in `etc/<env>/secrets.env`, which git ignores.
 
-## Developer Certificate of Origin
+## Contributor License Agreement (CLA)
 
-Every commit must be signed off: by adding a `Signed-off-by` line you certify the
-[Developer Certificate of Origin](https://developercertificate.org/), that you wrote the change
-or have the right to submit it under the repository's license (Apache-2.0).
+Every contribution needs the [CLA](CLA.md): you keep the rights on what you write, and you give
+the maintainer the right to distribute it with the project and to license it under other terms.
+The repositories are published under the GNU Affero General Public License v3.0 only
+(AGPL-3.0-only).
 
-    git commit -s -m "Prices: ..."
-
-A pull request whose commits aren't signed off can't be merged.
+By opening a pull request you confirm that you have read the CLA and agree to it. A pull request
+without that confirmation can't be merged.
 
 ## Code of conduct
 

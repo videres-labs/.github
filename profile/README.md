@@ -27,5 +27,6 @@ personal use, or need your own key). What each one allows is in forum's
 
 ## License
 
-Apache License 2.0. Contributions are welcome: see [CONTRIBUTING.md](https://github.com/portfoliai-labs/.github/blob/main/CONTRIBUTING.md)
+GNU Affero General Public License v3.0 only (AGPL-3.0-only). Contributions are welcome under the
+[CLA](https://github.com/portfoliai-labs/.github/blob/main/CLA.md): see [CONTRIBUTING.md](https://github.com/portfoliai-labs/.github/blob/main/CONTRIBUTING.md)
 and the [security policy](https://github.com/portfoliai-labs/.github/blob/main/SECURITY.md).
