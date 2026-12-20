@@ -1,30 +1,31 @@
 # Contributing to Videres
 
-Thank you for helping. Videres is a set of services and two frontends that anyone runs on
-their own machine; [forum](https://github.com/videres-labs/forum) holds what they share: the
-development stack, the service template, the shared libraries and the documentation.
+Thank you for helping. Two repositories are open:
+[tabella](https://github.com/videres-labs/tabella), the app (Flutter: phone and desktop), and
+[officina](https://github.com/videres-labs/officina), the libraries that compute its figures (each
+in Rust with a Python twin). Each one's README says how to build, test and run it; its
+`.claude/rules/` describe its layout and conventions.
 
 ## Before you start
 
-- Read forum's [docs/conventions.md](https://github.com/videres-labs/forum/blob/main/docs/conventions.md)
-  (contracts, errors, events, data, types) and
-  [docs/service-map.md](https://github.com/videres-labs/forum/blob/main/docs/service-map.md)
-  (what each service owns). Each repository's `CLAUDE.md` describes its own layout.
 - For anything larger than a fix, open an issue first, so the design can be agreed before the work.
-- A new data source must be one whose terms allow what the platform does with it: see
-  [docs/data-sources.md](https://github.com/videres-labs/forum/blob/main/docs/data-sources.md).
-  Sources that forbid automated access aren't accepted, and nothing may work around a site's
-  protection.
+- A figure is computed by a library, not in the app: a new calculation goes into officina (both
+  implementations, with its cases), and tabella calls it.
+- A new data source must be one whose terms allow what the app does with it: sources that forbid
+  automated access aren't accepted, and nothing may work around a site's protection. Cases and
+  fixtures hold no source's market data: synthetic prices only.
 
 ## Making a change
 
 1. Branch from `dev`; open the pull request against `dev`.
 2. Code, comments and commit messages in English.
-3. Keep each service's checks green: `make typecheck` (pyright, strict) and `make test`; for a
-   `.proto` change also `make proto`, `make proto-lint` and `make proto-breaking`.
-4. Constants live in the service's `constants/` package; every layer depends on `ports/` only
-   (forum's conventions, "Layers").
-5. No secrets in commits: they go in `etc/<env>/secrets.env`, which git ignores.
+3. Keep the checks green: in tabella `flutter analyze` and `flutter test`; in officina
+   `make typecheck`, `make test`, and for a library you changed its parity and contract
+   (`make test lib=<library>`).
+4. A change to a library's contract or behaviour comes with its cases; one that changes a figure
+   says why in the pull request.
+5. No secrets in commits: tabella's `env/*.json` are ignored, the `.example` files are the
+   templates.
 
 ## Contributor License Agreement (CLA)
 

@@ -6,79 +6,58 @@
 
 <p align="center">
   <em>Vide res</em>: see your things.<br>
-  A personal-finance and investment platform you run yourself.
+  A personal-finance and investment app that keeps your data on your device.
 </p>
 
 <p align="center">
-  <a href="https://github.com/videres-labs/videres">Install it</a> ·
-  <a href="https://github.com/videres-labs/forum">Develop it</a> ·
+  <a href="https://github.com/videres-labs/tabella">The app</a> ·
+  <a href="https://github.com/videres-labs/officina">The libraries</a> ·
   <a href="https://github.com/videres-labs/.github/blob/main/SECURITY.md">Report a vulnerability</a>
 </p>
 
 ---
 
-Your portfolios, bank accounts, crypto wallets, homes, taxes and documents in one place, on your
-computer or your own server. No third-party account is needed: sign-in, the database, file storage
-and email all run in your installation. The phone app can also work with no server at all.
+Your portfolios, crypto wallets, homes, taxes and documents in one place, on your phone or your
+computer. The app works on its own: your data is stored on the device and every figure is computed
+there. A Videres account adds what a device can't do alone, such as bank links, market data,
+syncing between your devices and the assistant.
 
 ## What it does
 
-- **Portfolios**: holdings from your brokers and wallets, performance net of costs, allocations,
-  risk, the investment policy you set, strategies to follow or share.
-- **Wallets and banks**: accounts and cards read through open banking (read only), categories and
-  budgets, transfers matched between your own accounts.
-- **On chain**: your addresses' balances and history, and orders placed from the app.
-- **Real estate**: properties, their values from public data, rents and costs.
+- **Portfolios**: holdings and transactions, performance net of costs, allocations, risk, the
+  investment policy you set, strategies to follow or share.
+- **Wallets and banks**: on-chain addresses' balances and history; with an account, bank accounts
+  and cards read through open banking (read only), categories and budgets.
+- **Real estate**: properties, their values from public data, rents, mortgages and costs.
 - **Taxes**: what you owe and when, under Italy's rules first.
 - **Documents and reports**: your files in folders, reports generated from your data.
 - **Advisors**: find one, share what you choose, message them and book a call; they read, you
-  decide. Their fees are paid directly to them.
-- **Journal**: articles and strategies published over Nostr, readable from every install.
-- **Assistant**: questions about your own data, on a model you choose (local or a provider's), or
-  none at all.
+  decide.
+- **Journal**: articles and strategies published over Nostr.
 
 ## Principles
 
-- **Your data stays yours.** It lives where you install Videres. Syncing between devices goes
-  through storage you choose (WebDAV or S3).
+- **Your data stays yours.** It lives on your device. Syncing between devices is end-to-end
+  encrypted.
 - **Analysis, never advice.** Videres shows the figures; what to do with them is up to you and
   your advisor.
 - **Public data, credited.** Central banks, ESMA's FIRDS, the SEC, GLEIF, OpenFIGI and the other
-  sources are named with what their terms allow:
-  [data sources](https://github.com/videres-labs/forum/blob/main/docs/data-sources.md).
+  sources are named with what their terms allow.
 - **Open protocols.** The Journal and messages travel over Nostr, so no single server owns them.
-- **Open source.** All the code is under the AGPL.
-
-## Where to start
-
-| Repository | Start here to |
-|---|---|
-| [videres](https://github.com/videres-labs/videres) | install it: a folder from the latest release, `bin/init`, `docker compose up -d` |
-| [forum](https://github.com/videres-labs/forum) | develop it: the stack, the service template, the shared libraries and the architecture |
+- **Open source app and calculations.** The app and the libraries are under the AGPL: what the app
+  shows can be checked line by line.
 
 ## The repositories
 
-Small Python services, each owning one domain and speaking gRPC, behind one public API. There is
-also a web app and a mobile app.
-
-| Area | Repositories |
+| Repository | What |
 |---|---|
-| Apps | **atrium** web app (Next.js) · **tabella** mobile app (Flutter) |
-| Gateway and accounts | **ianus** public API · **civis** users · **tessera** plans |
-| Investments | **nucleo** portfolios · **mercurius** market data · **census** instruments' profiles · **mercatura** orders · **negotiator** brokers |
-| Money | **arca** wallets and banks · **catena** on chain · **fiscus** taxes · **praedium** real estate |
-| People | **colloquium** chats and appointments · **honorarium** advisors' fees · **praeco** notifications |
-| Content | **acta** the Journal · **pons** the Nostr network · **nuntius** news · **scriba** reports · **tabularium** documents |
-| Sync and AI | **speculum** cloud sync · **augur**, **interpres** and **custos** the assistant |
-| Shared | **nomen** instrument identity · **regiones** public datasets |
-
-Each service's computations live in its own library, in Rust with a Python twin. The phone app
-runs the same libraries in local mode.
+| [tabella](https://github.com/videres-labs/tabella) | the app (Flutter): iOS and Android, macOS in progress |
+| [officina](https://github.com/videres-labs/officina) | the libraries behind every figure, each in Rust (what the app runs) with a Python twin, held to the same cases |
+| [regiones](https://github.com/videres-labs/regiones) | public datasets the app reads (Italy's real-estate quotations) |
 
 ## Status
 
-In active development, towards a first public release. Some repositories are still private while
-they are prepared to be opened.
+In active development, towards a first public release.
 
 ## License
 
